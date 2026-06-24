@@ -367,4 +367,5 @@ GLOBAL_LIST_INIT(prey_release_sounds, list(
 #define CGP_FACTION_CATGIRL "catgirl"
 #define CGP_FACTION_BOTH    "both"
 #define CGP_FACTION_NEITHER "neither"
+#define CGP_FACTION_UNASSIGNED "unassigned"
 

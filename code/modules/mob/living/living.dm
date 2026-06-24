@@ -32,6 +32,7 @@
 	// 	"type"="outline",
 	// 	"size"=1,
 	// 	"color"= "#000000"))
+	SScatgirl_paradise.on_mob_initialized(src)
 
 /mob/living/prepare_huds()
 	..()

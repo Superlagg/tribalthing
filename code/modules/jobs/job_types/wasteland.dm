@@ -1305,7 +1305,7 @@ Raider
 	matchmaking_allowed = list(
 		/datum/matchmaking_pref/rival = list(
 			/datum/job/townfolk/f13mayor,
-			/datum/job/townfolk/f13sheriff,
+			/datum/job/cgp/murrine_team/squad_leader,
 			/datum/job/townfolk/f13detective,
 		),
 		/datum/matchmaking_pref/patron = list(

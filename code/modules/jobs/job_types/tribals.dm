@@ -1,6 +1,6 @@
 /datum/outfit/job/tribal/
 	name = "Tribal"
-	jobtype = /datum/job/tribal/
+	jobtype = /datum/job/cgp/catgirl_team/
 	belt = /obj/item/supplykit
 	shoes = /obj/item/clothing/shoes/sandal
 	gloves = /obj/item/clothing/gloves/f13/handwraps
@@ -39,7 +39,7 @@ Tribal Chief
 
 // /datum/outfit/job/tribal/f13chief
 // 	name =	"Chief"
-// 	jobtype =	/datum/job/tribal/chief
+// 	jobtype =	/datum/job/cgp/catgirl_team/chief
 // 	head =	/obj/item/clothing/head/helmet/f13/wayfarer/chief/green
 // 	uniform =	/obj/item/clothing/under/f13/wayfarer
 // 	belt =	/obj/item/storage/backpack/spearquiver
@@ -73,7 +73,7 @@ Tribal Shaman
 
 // /datum/outfit/job/tribal/f13shaman
 // 	name = "Spiritual Leader"
-// 	jobtype = /datum/job/tribal/spiritual_leader
+// 	jobtype = /datum/job/cgp/catgirl_team/spiritual_leader
 // 	belt = /obj/item/supplykit
 // 	uniform = /obj/item/clothing/under/f13/tribe
 // 	gloves = /obj/item/clothing/gloves/f13/handwraps
@@ -123,7 +123,7 @@ Tribal Hunt Master
 
 /datum/outfit/job/tribal/f13hunter
 	name = "Head Warrior"
-	jobtype = /datum/job/tribal/f13hunter
+	jobtype = /datum/job/cgp/catgirl_team/warrior
 	head = /obj/item/clothing/head/poppycrown
 	belt = /obj/item/storage/belt/utility/mining/primitive
 	uniform = /obj/item/clothing/under/civ/mayan_loincloth
@@ -154,7 +154,7 @@ Druid
 
 // /datum/outfit/job/tribal/f13druid
 // 	name = "Harvest Leader"
-// 	jobtype = /datum/job/tribal/harvest_leader
+// 	jobtype = /datum/job/cgp/catgirl_team/harvest_leader
 // 	head = /obj/item/clothing/head/helmet/f13/wayfarer/antler
 // 	belt = /obj/item/supplykit
 // 	uniform = /obj/item/clothing/under/f13/wayfarer/acolyte
@@ -177,7 +177,7 @@ Druid
 Villager
 */
 
-/datum/job/tribal/f13villager
+/datum/job/cgp/catgirl_team/f13villager
 	title = "Villager"
 	flag = F13VILLAGER
 	department_flag = TRIBAL
@@ -203,19 +203,19 @@ Villager
 */
 	// matchmaking_allowed = list(
 	// 	/datum/matchmaking_pref/friend = list(
-	// 		/datum/job/tribal,
+	// 		/datum/job/cgp/catgirl_team,
 	// 	),
 	// 	/datum/matchmaking_pref/rival = list(
-	// 		/datum/job/tribal,
+	// 		/datum/job/cgp/catgirl_team,
 	// 	),
 	// 	/datum/matchmaking_pref/mentor = list(
-	// 		/datum/job/tribal/f13villager,
-	// 		/datum/job/tribal/spirit_pledged,
+	// 		/datum/job/cgp/catgirl_team/f13villager,
+	// 		/datum/job/cgp/catgirl_team/spirit_pledged,
 	// 	),
 	// 	/datum/matchmaking_pref/disciple = list(
-	// 		/datum/job/tribal/harvest_leader,
-	// 		/datum/job/tribal/f13villager,
-	// 		/datum/job/tribal/f13hunter,
+	// 		/datum/job/cgp/catgirl_team/harvest_leader,
+	// 		/datum/job/cgp/catgirl_team/f13villager,
+	// 		/datum/job/cgp/catgirl_team/warrior,
 	// 	),
 	// )
 
@@ -228,7 +228,7 @@ Villager
 
 /datum/outfit/job/tribal/f13villager
 	name = "Villager"
-	jobtype = /datum/job/tribal/f13villager
+	jobtype = /datum/job/cgp/catgirl_team/f13villager
 	belt = /obj/item/supplykit
 	uniform = /obj/item/clothing/under/f13/wayfarer
 	gloves = /obj/item/clothing/gloves/f13/handwraps
@@ -298,7 +298,7 @@ Hunter
 
 /datum/outfit/job/tribal/f13hunter
 	name = "Warrior"
-	jobtype = /datum/job/tribal/f13hunter
+	jobtype = /datum/job/cgp/catgirl_team/warrior
 	head = /obj/item/clothing/head/helmet/f13/wayfarer/antler
 	belt = /obj/item/storage/belt/utility/mining/primitive
 	uniform = /obj/item/clothing/under/civ/mayan_loincloth
@@ -346,7 +346,7 @@ Spirit-Pledged
 */
 // /datum/outfit/job/tribal/f13spiritpledged
 // 	name = "Spirit-Pledged"
-// 	jobtype = /datum/job/tribal/spirit_pledged
+// 	jobtype = /datum/job/cgp/catgirl_team/spirit_pledged
 // 	uniform = /obj/item/clothing/under/f13/wayfarer
 // 	id = /obj/item/card/id/tribetattoo
 // 	belt = /obj/item/supplykit
@@ -369,7 +369,7 @@ Guardian
 
 // /datum/outfit/job/tribal/f13guardian
 // 	name = "Guardian"
-// 	jobtype = /datum/job/tribal/guardian
+// 	jobtype = /datum/job/cgp/catgirl_team/guardian
 // 	uniform = /obj/item/clothing/under/f13/wayfarer/hunter
 // 	gloves = /obj/item/clothing/gloves/f13/handwraps
 // 	shoes = /obj/item/clothing/shoes/sandal
@@ -387,7 +387,7 @@ Guardian
 
 // /datum/outfit/job/den/f13dualcitizen
 // 	name = "Dual Citizen"
-// 	jobtype = /datum/job/tribal/dual_citizen
+// 	jobtype = /datum/job/cgp/catgirl_team/dual_citizen
 // 	belt = /obj/item/supplykit
 // 	uniform = /obj/item/clothing/under/f13/wayfarer
 // 	gloves = /obj/item/clothing/gloves/f13/handwraps

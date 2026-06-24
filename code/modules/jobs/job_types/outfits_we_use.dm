@@ -252,7 +252,7 @@
 
 /datum/outfit/job/cb/guild/deputy
 	name = "Trooper"
-	jobtype = /datum/job/townfolk/f13deputy
+	jobtype = /datum/job/cgp/murrine_team/trooper
 	head = /obj/item/clothing/head/helmet/swat
 	belt = /obj/item/storage/belt/army
 	uniform = /obj/item/clothing/under/f13/enclave/peacekeeper
@@ -282,7 +282,7 @@
 
 /datum/outfit/job/cb/guild/deputy/gunner
 	name = "Dart Gunner"
-	jobtype = /datum/job/townfolk/f13deputy
+	jobtype = /datum/job/cgp/murrine_team/trooper
 	head = /obj/item/clothing/head/beret/enclave
 	belt = /obj/item/storage/bag/casings
 	uniform = /obj/item/clothing/under/f13/enclave/peacekeeper
@@ -297,7 +297,7 @@
 
 /datum/outfit/job/cb/guild/deputy/engineer
 	name = "Murrine Engineer"
-	jobtype = /datum/job/townfolk/f13deputy
+	jobtype = /datum/job/cgp/murrine_team/trooper
 	head = /obj/item/clothing/head/beret/eng
 	belt = /obj/item/storage/bag/casings
 	uniform = /obj/item/clothing/under/f13/enclave/peacekeeper
@@ -315,7 +315,7 @@
 
 /datum/outfit/job/cb/guild/deputy/ranger
 	name = "Murrine Ranger"
-	jobtype = /datum/job/townfolk/f13deputy
+	jobtype = /datum/job/cgp/murrine_team/trooper
 	head = /obj/item/clothing/head/beret/ncr/ncr_sof
 	belt = null
 	uniform = /obj/item/clothing/under/f13/enclave/peacekeeper
@@ -330,7 +330,7 @@
 
 /datum/outfit/job/cb/guild/deputy/bruiser
 	name = "Murrine Bruiser"
-	jobtype = /datum/job/townfolk/f13deputy
+	jobtype = /datum/job/cgp/murrine_team/trooper
 	head = /obj/item/clothing/head/beret/ncr/ncr_sof/bruiser
 	belt = null
 	uniform = /obj/item/clothing/under/f13/enclave/peacekeeper
@@ -346,7 +346,7 @@
 
 /datum/outfit/job/cb/guild/deputy/grenadier
 	name = "Murrine Grenadier"
-	jobtype = /datum/job/townfolk/f13deputy
+	jobtype = /datum/job/cgp/murrine_team/trooper
 	head = /obj/item/clothing/head/f13/army/beret
 	belt = null
 	uniform = /obj/item/clothing/under/f13/enclave/peacekeeper
@@ -365,7 +365,7 @@
 
 /datum/outfit/job/cb/guild/deputy/sheriff
 	name = "Squad Leader"
-	jobtype = /datum/job/townfolk/f13sheriff
+	jobtype = /datum/job/cgp/murrine_team/squad_leader
 	head = /obj/item/clothing/head/beret
 	belt = /obj/item/storage/belt/army
 	uniform = /obj/item/clothing/under/f13/enclave/peacekeeper

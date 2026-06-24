@@ -1,7 +1,27 @@
+ABSTRACT_TYPE(/datum/job/cgp)
+/datum/job/cgp
+	title = "Base CGP Job"
+	total_positions = -1
+	spawn_positions = -1
+	access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
+	minimal_access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
+	var/is_cgp_job = TRUE
+	var/cgp_team = CGP_FACTION_NEITHER
+
+ABSTRACT_TYPE(/datum/job/cgp/murrine_team)
+/datum/job/cgp/murrine_team
+	title = "Base Murrine Job"
+	cgp_team = CGP_FACTION_MURRINE
+
+ABSTRACT_TYPE(/datum/job/cgp/catgirl_team)
+/datum/job/cgp/catgirl_team
+	title = "Base Catgirl Job"
+	cgp_team = CGP_FACTION_CATGIRL
+
 //////////////////////////////
 /// sheriff
 /// A sheriff, here to serve drinks and listen to people's problems
-/datum/job/townfolk/f13sheriff
+/datum/job/cgp/murrine_team/squad_leader
 	title = "Squad Leader"
 	flag = F13BARKEEP	
 	total_positions = 1
@@ -9,25 +29,21 @@
 	description = "You are the Squad Leader. You lead the catlonial murrines into capturing catgirls for to be made into maids. Your work is essential to the survival of the town."
 	supervisors = "the Adventurers Guild"
 	outfit = /datum/outfit/job/cb/guild/deputy/sheriff
-	access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	minimal_access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	faction = CGP_FACTION_MURRINE
+
 //////////////////////////////
 /// Deputy
 /// A Deputy, here to serve drinks and listen to people's problems
-/datum/job/townfolk/f13deputy
+/datum/job/cgp/murrine_team/trooper
 	title = "Trooper"
 	flag = F13BARKEEP	
 	description = "You are a Trooper. You are the backbone of the settlement, here to capture catgirls to be made into maids. Your work is essential to the survival of the town."
 	supervisors = "The Squad Leaders"
 	outfit = /datum/outfit/job/cb/guild/deputy
-	access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	minimal_access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	faction = CGP_FACTION_MURRINE
+
 //////////////////////////////
 /// Deputy
 /// A Deputy, here to serve drinks and listen to people's problems
-/datum/job/townfolk/murrinegunner
+/datum/job/cgp/murrine_team/dartgunner
 	title = "Dartgunner"
 	flag = F13BARKEEP	
 	total_positions = 2
@@ -35,11 +51,9 @@
 	description = "You are a Murrine Gunner, armed with a dart machinegun capable of mobile supressing fire."
 	supervisors = "The Squad Leaders"
 	outfit = /datum/outfit/job/cb/guild/deputy/gunner
-	access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	minimal_access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	faction = CGP_FACTION_MURRINE
 
-/datum/job/townfolk/murrineengineer
+
+/datum/job/cgp/murrine_team/engineer
 	title = "Murrine Engineer"
 	flag = F13BARKEEP
 	total_positions = 2
@@ -47,11 +61,9 @@
 	description = "You are a Murrine Engineer, a master of mechanical turrets and area denial."
 	supervisors = "The Squad Leaders"
 	outfit = /datum/outfit/job/cb/guild/deputy/engineer
-	access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	minimal_access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	faction = CGP_FACTION_MURRINE
 
-/datum/job/townfolk/murrineranger
+
+/datum/job/cgp/murrine_team/ranger
 	title = "Murrine Ranger"
 	flag = F13BARKEEP
 	total_positions = 2
@@ -59,11 +71,9 @@
 	description = "You are a Murrine Ranger, master of speed and the best of the worst."
 	supervisors = "The Squad Leaders"
 	outfit = /datum/outfit/job/cb/guild/deputy/ranger
-	access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	minimal_access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	faction = CGP_FACTION_MURRINE
 
-/datum/job/townfolk/murrinebruiser
+
+/datum/job/cgp/murrine_team/bruiser
 	title = "Murrine Bruiser"
 	flag = F13BARKEEP
 	total_positions = 2
@@ -71,12 +81,10 @@
 	description = "You are a Murrine Bruiser, the bulwark of the corp."
 	supervisors = "The Squad Leaders"
 	outfit = /datum/outfit/job/cb/guild/deputy/bruiser
-	access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	minimal_access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	faction = CGP_FACTION_MURRINE
 
 
-/datum/job/townfolk/murrinegrenadier
+
+/datum/job/cgp/murrine_team/grenadier
 	title = "Murrine Grenadier"
 	flag = F13BARKEEP
 	total_positions = 2
@@ -84,23 +92,20 @@
 	description = "You are a Murrine Grenadier, a real tosser."
 	supervisors = "The Squad Leaders"
 	outfit = /datum/outfit/job/cb/guild/deputy/grenadier
-	access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	minimal_access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	faction = CGP_FACTION_MURRINE
+
 //////////////////////////////
 /// Deputy
 /// A Deputy, here to serve drinks and listen to people's problems
-/datum/job/townfolk/f13deputy/capturedcatgirl
+/datum/job/cgp/murrine_team/captured_catgirl
 	title = "Captured Native"
 	description = "You were captured by the invading Murrines, they dressed you in a maid outfit and have been trying to teach you to clean."
 	supervisors = "None, sorta.  The marines if you want to be technical."
 	enforces = "Not much in particular, but like.  If you wanna try to escape go ahead."
 	forbids = "Not a whole lot of much. Live your life, crechor."
 	outfit = /datum/outfit/job/cb/capturedcatgirl
-	faction = list(CGP_FACTION_MURRINE, CGP_FACTION_CATGIRL)
 
 
-/datum/job/townfolk/f13deputy/teacher
+/datum/job/cgp/murrine_team/teacher
 	title = "Housekeeping Specialist"
 	flag = F13BARKEEP
 	total_positions = 2
@@ -108,16 +113,12 @@
 	description = "You are a Murrines specialist trained in teaching the Nyampire captives how to be proper maids."
 	supervisors = "The Squad Leaders"
 	outfit = /datum/outfit/job/cb/guild/deputy/housekeeping
-	access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	minimal_access = list(ACCESS_BAR, ACCESS_CARGO_BOT, ACCESS_CARGO, ACCESS_GUILD)
-	faction = CGP_FACTION_MURRINE
-
 
 
 //////////////////////////////
 /// Tribal Head Forager
 /// The head forager of the tribe, who leads the hunters to find cute tribal furries
-/datum/job/tribal/head_forager
+/datum/job/cgp/catgirl_team/head_warrior
 	title = "Head Warrior"
 	flag = F13HHUNTER
 	total_positions = 2
@@ -128,12 +129,11 @@
 	description = "The Gods have chosen you to be a Warleader for our warriors, only you can prove if you're fit for this position.  Capture the invaders and integrate them into the Nyampire."
 	outfit = /datum/outfit/job/cb/catgirl/warrior/head
 	paycheck = COINS_TO_CREDITS(100) // 100 copper per hour
-	faction = CGP_FACTION_CATGIRL
 
 //////////////////////////////
 /// Tribal Forager
 /// A forager of the tribe, who helps the head forager find cute tribal furries
-/datum/job/tribal/f13hunter
+/datum/job/cgp/catgirl_team/warrior
 	title = "Warrior"
 	flag = F13HUNTER
 	total_positions = 999
@@ -144,11 +144,10 @@
 	description = "You are a warrior of the Nyan-Nyan Neko Nyampire, one of the greatest warriors this planet has to offer.  Clad in bones of monsters these invaders would cower before and gifted with skills untold."
 	outfit = /datum/outfit/job/cb/catgirl/warrior
 	paycheck = COINS_TO_CREDITS(75) // 75 copper per hour
-	faction = CGP_FACTION_CATGIRL
 //////////////////////////////
 /// Tribal Forager
 /// A forager of the tribe, who helps the head forager find cute tribal furries
-/datum/job/tribal/snipergunter
+/datum/job/cgp/catgirl_team/blowsniper
 	title = "Blowsniper"
 	flag = F13HUNTER
 	total_positions = 2
@@ -159,9 +158,8 @@
 	description = "You are a sniper, trained with a blow dart gun and taught in the ways of being a bush."
 	outfit = /datum/outfit/job/cb/catgirl/warrior/sniper
 	paycheck = COINS_TO_CREDITS(75) // 75 copper per hour
-	faction = CGP_FACTION_CATGIRL
 
-/datum/job/tribal/nyanfiltrator
+/datum/job/cgp/catgirl_team/nyanfiltrator
 	title = "Nyanfiltrator"
 	flag = F13HUNTER
 	total_positions = 2
@@ -172,9 +170,8 @@
 	description = "A high class warrior, gifted with magical tech rendered from the ancients to hide yourself on the move and trained to use brass knyackles to down foes rapidly from behind."
 	outfit = /datum/outfit/job/cb/catgirl/warrior/nyanfiltrator
 	paycheck = COINS_TO_CREDITS(75) // 75 copper per hour
-	faction = CGP_FACTION_CATGIRL
 
-/datum/job/tribal/jagnyarwarrior
+/datum/job/cgp/catgirl_team/jagnyar_warrior
 	title = "Jagnyar Warrior"
 	flag = F13HUNTER
 	total_positions = 2
@@ -185,9 +182,8 @@
 	description = "The Nyampires most decorated warriors, raised from birth to be the fastest and bestest, better than all the restest."
 	outfit = /datum/outfit/job/cb/catgirl/jagnyarwarrior
 	paycheck = COINS_TO_CREDITS(75) // 75 copper per hour
-	faction = CGP_FACTION_CATGIRL
 
-/datum/job/tribal/stickspinner
+/datum/job/cgp/catgirl_team/stick_spinner
 	title = "Stick-Spinner"
 	flag = F13HUNTER
 	total_positions = 2
@@ -198,9 +194,8 @@
 	description = "A warrior dedicated to the defense of the Nyampire, your skills with the Quartersnyaff are legendary."
 	outfit = /datum/outfit/job/cb/catgirl/stickspinner
 	paycheck = COINS_TO_CREDITS(75) // 75 copper per hour
-	faction = CGP_FACTION_CATGIRL
 
-/datum/job/tribal/catnapper
+/datum/job/cgp/catgirl_team/catnapper
 	title = "Catnapper"
 	flag = F13HUNTER
 	total_positions = 2
@@ -211,9 +206,8 @@
 	description = "Trained in the arts of the gripwire and its finer uses your purpose is area de-nyial."
 	outfit = /datum/outfit/job/cb/catgirl/warrior/catnapper
 	paycheck = COINS_TO_CREDITS(75) // 75 copper per hour
-	faction = CGP_FACTION_CATGIRL
 
-/datum/job/tribal/meowlitia
+/datum/job/cgp/catgirl_team/meowlitia
 	title = "Meowlitia"
 	flag = F13HUNTER
 	total_positions = 3
@@ -224,9 +218,8 @@
 	description = "A brand new military position produced by the Nyamperial forces upon contact with the Murrines.  The best of the best!"
 	outfit = /datum/outfit/job/cb/catgirl/warrior/meowlitia
 	paycheck = COINS_TO_CREDITS(75) // 75 copper per hour
-	faction = CGP_FACTION_CATGIRL
 
-/datum/job/tribal/head_forager/captured
+/datum/job/cgp/catgirl_team/captured_murrine
 	title = "Captured Murrine"
 	total_positions = -1
 	spawn_positions = -1
@@ -235,14 +228,10 @@
 	forbids = "Nothing in particular."
 	description = "You've been captured by the enemy. You probably want to escape, but maybe you don't."
 	outfit = /datum/outfit/job/cb/catgirl/warrior/captured
-	faction = list(CGP_FACTION_MURRINE, CGP_FACTION_CATGIRL)
 
-
-
-
-
-
-
+///////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////
 
 /obj/item/gun/flintlock/musket/catgirl
 	name = "Arisnyaka Mk. 2"

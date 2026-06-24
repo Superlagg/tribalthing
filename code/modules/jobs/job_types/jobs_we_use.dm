@@ -421,7 +421,7 @@
 //////////////////////////////
 /// Tribal
 /// Those who have returned to monke cus why not
-/datum/job/tribal
+/datum/job/cgp/catgirl_team
 	department_flag = TRIBAL
 	selection_color = "#ffeeaa"
 	faction = FACTION_TRIBE
@@ -449,7 +449,7 @@
 // //////////////////////////////
 // /// Tribal Chief
 // /// The leader of the tribe, who gets first dibs on the cute tribal furries
-// /datum/job/tribal/chief
+// /datum/job/cgp/catgirl_team/chief
 // 	title = "Chief"
 // 	flag = F13CHIEF
 // 	total_positions = 1
@@ -464,7 +464,7 @@
 // //////////////////////////////
 // /// Tribal Spiritual Leader
 // /// The spiritual leader of the tribe, who gets first dibs on the other end of those cute tribal furries
-// /datum/job/tribal/spiritual_leader
+// /datum/job/cgp/catgirl_team/spiritual_leader
 // 	title = "Spiritual Leader"
 // 	flag = F13SHAMAN
 // 	total_positions = 2
@@ -480,7 +480,7 @@
 // //////////////////////////////
 // /// Tribal Guardian
 // /// A guardian of the tribe, who protects the cute tribal furries
-// /datum/job/tribal/guardian
+// /datum/job/cgp/catgirl_team/guardian
 // 	title = "Guardian"
 // 	flag = F13GUARDIAN
 // 	total_positions = 3
@@ -493,7 +493,7 @@
 // //////////////////////////////
 // /// Tribal Spirit Pledged
 // /// A cute furry who wants to be part of the tribe
-// /datum/job/tribal/spirit_pledged
+// /datum/job/cgp/catgirl_team/spirit_pledged
 // 	title = "Spirit-Pledged"
 // 	flag = F13SPIRITPLEDGED
 // 	supervisors = "All other tribals."
@@ -504,7 +504,7 @@
 // //////////////////////////////
 // /// Tribal Dual Citizen
 // /// A cute furry who wants to be part of the tribe and the town
-// /datum/job/tribal/dual_citizen
+// /datum/job/cgp/catgirl_team/dual_citizen
 // 	title = "Dual Citizen"
 // 	flag = F13VILLAGER
 // 	department_flag = TRIBAL | DEP_OASIS

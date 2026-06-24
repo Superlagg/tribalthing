@@ -265,14 +265,6 @@
 			to_chat(usr, span_danger("The round is either not ready, or has already finished..."))
 			return
 
-		if((length_char(client.prefs.features["flavor_text"])) < MIN_FLAVOR_LEN)
-			to_chat(client.mob, span_danger("Your flavortext does not meet the minimum of [MIN_FLAVOR_LEN] characters."))
-			return
-
-		if((length_char(client.prefs.features["ooc_notes"])) < MIN_OOC_LEN || client.prefs.features["ooc_notes"] == OOC_NOTE_TEMPLATE)
-			to_chat(client.mob, span_danger("Your ooc notes is empty, please enter information about your roleplaying preferences."))
-			return
-
 		if(href_list["late_join"] == "override")
 			LateChoices()
 			return
@@ -289,10 +281,6 @@
 				SSticker.queued_players += usr
 				to_chat(usr, span_notice("You have been added to the queue to join the game. Your position in queue is [SSticker.queued_players.len]."))
 			return
-
-/* 		if(GLOB.data_core.get_record_by_name(client.prefs.real_name))
-			alert(src, "This character name is already in use. Choose another.")
-			return */
 
 		PreLateChoices()
 
@@ -544,14 +532,6 @@
 	
 	if(!check_examine_and_ooc())
 		return FALSE
-
-	// if((length_char(client.prefs.features["flavor_text"])) < MIN_FLAVOR_LEN)
-	// 	to_chat(client.mob, span_danger("Your flavortext does not meet the minimum of [MIN_FLAVOR_LEN] characters."))
-	// 	return FALSE
-
-	// if((length_char(client.prefs.features["ooc_notes"])) < MIN_OOC_LEN || client.prefs.features["ooc_notes"] == OOC_NOTE_TEMPLATE)
-	// 	to_chat(client.mob, span_danger("Your ooc notes is empty, please enter information about your roleplaying preferences."))
-	// 	return
 
 	var/arrivals_docked = TRUE
 	if(SSshuttle.arrivals)

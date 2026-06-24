@@ -8,3 +8,7 @@
  * A major difference is that this will result in rational numbers, while get_dist() will only produce integers.
  */
 #define GET_DIST_EUCLIDEAN(source, target) ( sqrt(((source.x-target.x)**2) + ((source.y-target.y)**2)) )
+
+/// ripped directly from goonstation, cus it works great. thanks zewaka or whoever!
+#define ABSTRACT_TYPE(type) /datum/_is_abstract/##type
+#define IS_ABSTRACT(type) text2path("/datum/_is_abstract/[type]")
